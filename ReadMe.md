@@ -1,5 +1,7 @@
 # Talha Abid (talhaabidj)
 
+**Portfolio:** https://talhaabidj.github.io
+
 **Founder of [Ludilume Studios](https://www.linkedin.com/company/ludilume/) · AI engineer & game developer**
 🥉 3rd place, $2,000 Gemini Award at lablab.build's *Transforming Enterprise Through AI* hackathon · USAII Global AI Hackathon 2026 finalist · shipped **[Pawpon](https://pawpon.app)** on Google Play
 
